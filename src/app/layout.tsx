@@ -52,8 +52,6 @@ const organizationJsonLd = {
   telephone: contact.phone,
   slogan: company.tagline,
   description: company.description,
-  foundingDate: company.incorporatedOn,
-  taxID: company.taxId,
   identifier: {
     "@type": "PropertyValue",
     propertyID: "CAC RC Number",

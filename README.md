@@ -1,6 +1,6 @@
 # SILGO META LIMITED — Corporate Website
 
-The corporate website for **SILGO META LIMITED** (RC No. 6879305), an independent corporate advisory
+The corporate website for **SILGO META LIMITED** (RC No. 679305), an independent corporate advisory
 and strategic financial facilitation company connecting businesses with suitable funding
 opportunities. Five service pillars: strategic capital access and funding facilitation, capital
 markets readiness and transaction advisory, corporate finance and strategic advisory, technology and
@@ -145,10 +145,10 @@ navy `#10243A` and warm white `#FAF9F6`. Accessible text shades are defined in
 
 The site uses only facts from the supplied company profile. Please confirm:
 
-- **Registration details** (`src/content/site.ts`): RC No. 6879305, incorporated 17 February 2023
-  under CAMA 2020 as a private company limited by shares, and TIN 31301271-0001, as given in the
-  updated company profile (December 2026). The RC number replaces the earlier 679305; confirm it against
-  the CAC Certificate of Incorporation.
+- **Registration details**: RC No. 679305 is displayed. The previously published establishment date
+  (17 February 2023) and "incorporated under CAMA 2020" statement appear inconsistent with that RC
+  number and are hidden until confirmed against the CAC Certificate of Incorporation
+  (`src/content/site.ts`).
 - **Regulatory review**: the fee model (including success-related fees) and the scope of introductions
   should be reviewed by Nigerian counsel against the Investments and Securities Act 2025 and SEC rules.
 - **Representative engagement profile** (featured Commercial Paper readiness profile): present it as
@@ -157,12 +157,11 @@ The site uses only facts from the supplied company profile. Please confirm:
 - **Case studies** (`src/content/projects.ts`): permission to publish client names (CFAO International,
   Brilliant eSystems) and the ₦1,350,000,000 reported transaction value. The other case studies do not yet have a client objective or
   engagement status; add them once verified. Set `published: false` to hide any entry.
-- **Leadership** (`src/content/site.ts`): biographies come from the updated company profile; the
-  Leadership page shows the full profile and the home page a short summary. Headshots can be added
-  if approved. Board and senior adviser names are not published until confirmed.
+- **Leadership** (`src/content/site.ts`): the summaries are based on job titles only. Supply approved
+  biographies and, if desired, approved headshots. Board and senior adviser details are not published.
 - **Insights** (`src/content/insights.ts`): the four topics are labelled as outlines (forthcoming).
   Replace with approved article text, then set `status: "published"` and a real `publishedOn` date.
-- **Drafted copy for review**: the governance paragraph on the Leadership page, the careers culture descriptions and the
+- **Drafted copy for review**: About page mission and vision, the governance paragraph on the Leadership page, the careers culture descriptions and the
   privacy notice (which should be reviewed by counsel against the Nigeria Data Protection Act 2023).
 - **Photography and video**: the site uses licensed stock media (see "Photography and video" below). Genuine company photography can replace it at any time.
 - **Maps**: office links search Google Maps by address; no coordinates are assumed. An embedded

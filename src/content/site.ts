@@ -39,18 +39,10 @@ export const company = {
   description:
     "Silgo Meta Limited is an independent corporate advisory and strategic financial facilitation company connecting businesses across Nigeria with suitable funding opportunities.",
   /** Corporate Affairs Commission (CAC) registration number. */
-  rcNumber: "6879305",
-  rcLabel: "RC No. 6879305",
+  rcNumber: "679305",
+  rcLabel: "RC No. 679305",
   registration:
-    "Registered in Nigeria with the Corporate Affairs Commission (CAC) under RC No. 6879305.",
-  /** Date of incorporation (ISO) and its display form. */
-  incorporatedOn: "2023-02-17",
-  incorporatedLabel: "17 February 2023",
-  incorporation:
-    "Incorporated on 17 February 2023 under the Companies and Allied Matters Act (CAMA) 2020 as a private company limited by shares.",
-  companyType: "Private company limited by shares",
-  /** Tax Identification Number (TIN). */
-  taxId: "31301271-0001",
+    "Registered in Nigeria with the Corporate Affairs Commission (CAC) under RC No. 679305.",
   /**
    * CAC registration is a company registration only. It is not an SEC, CBN or
    * other financial-services licence or authorization.
@@ -59,8 +51,10 @@ export const company = {
     "CAC company registration is not a licence or authorization from the Securities and Exchange Commission (SEC), the Central Bank of Nigeria (CBN) or any other financial-services regulator.",
   locations: "Abuja | Kano | Nigeria",
   website: siteUrl,
-  /** Technology partners named in the company profile. */
-  technicalAlliances: ["Brilliant eSystems Limited", "Browse Point Limited"],
+  // PENDING VERIFICATION (Phase 1 audit, V1): the previously published
+  // establishment date (17 February 2023) and "incorporated under CAMA 2020"
+  // statement appear inconsistent with RC No. 679305. They are not displayed
+  // until confirmed against the CAC Certificate of Incorporation.
 } as const;
 
 export const contact = {
@@ -162,30 +156,16 @@ export const values = [
   },
 ] as const;
 
-export type NamedText = { name: string; text: string };
-
-/** Full executive biography, shown on the Leadership page. */
-export type LeaderProfile = {
-  /** Professional role line, e.g. the advisory specialism. */
-  role?: string;
-  overview: string[];
-  practiceAreas?: NamedText[];
-  achievements?: NamedText[];
-  qualifications?: NamedText[];
-  engagementAreas?: string[];
-};
-
 export type Leader = {
   name: string;
   initials: string;
   title: string;
   /**
-   * Short summary used on cards (home page). Taken from the approved company
-   * profile; do not add qualifications that are not documented.
+   * Summary of the role. Replace with the approved biography from the
+   * company profile; do not add qualifications that are not documented.
    */
   summary: string;
   focus: string[];
-  profile?: LeaderProfile;
 };
 
 export const leaders: Leader[] = [
@@ -194,107 +174,18 @@ export const leaders: Leader[] = [
     initials: "MDA",
     title: "Chief Executive Officer (CEO) & Strategic Partner",
     summary:
-      "Banking executive, financial consultant and system architect with extensive experience across commercial banking, institutional portfolio management, non-interest financial engineering and enterprise ICT architecture in West Africa.",
-    focus: ["Executive leadership", "Strategic partnerships", "Financial engineering"],
-    profile: {
-      role: "Banking, Enterprise Risk & Financial Engineering",
-      overview: [
-        "M. D. Ahmad is a banking executive and financial consultant with extensive experience across commercial banking, institutional portfolio management, and non-interest financial engineering in West Africa. He specializes in designing structured financing models, enterprise risk management systems, and public-private financial partnerships that bridge real-sector development with institutional capital.",
-        "Mr. Ahmad advises corporate clients, government agencies, and institutional investors on capital structuring, risk governance, liquidity optimization, and ecosystem banking integration across Northern Nigeria and the wider sub-region.",
-      ],
-      practiceAreas: [
-        {
-          name: "Structured Non-Interest Finance",
-          text: "Structuring asset-backed financial tools (Murabaha, Ijara, and Sukuk) to support real estate development, infrastructure, trade hubs, and corporate expansion without equity dilution.",
-        },
-        {
-          name: "Enterprise Risk Management & Governance",
-          text: "Design of institutional risk frameworks, cybersecurity compliance models, internal financial controls, and regulatory alignment.",
-        },
-        {
-          name: "Ecosystem Banking & Digitalization",
-          text: "Automated payment collection systems, cash-flow-backed credit underwriting, and transaction technology for large public and private institutions.",
-        },
-        {
-          name: "Public Sector & Institutional Modernization",
-          text: "Structuring public-private financing mechanisms for social infrastructure, municipal systems, healthcare, and educational technology initiatives.",
-        },
-        {
-          name: "Corporate & Public-Sector Capital Advisory",
-          text: "Advising enterprises and public bodies on cash management, working capital efficiency, and long-term liquidity strategies.",
-        },
-      ],
-      achievements: [
-        {
-          name: "Institutional Digitalization",
-          text: "Directed the deployment of automated digital payment and reconciliation channels across major institutional networks, reducing operational cash leakage and establishing audited cash-flow records for collateral-free credit expansion.",
-        },
-        {
-          name: "Non-Interest Capital Solutions",
-          text: "Led the design and deployment of non-interest credit facilities for corporate entities, expanding trade liquidity while maintaining low non-performing loan (NPL) exposure.",
-        },
-        {
-          name: "Risk & Regulatory Architecture",
-          text: "Contributed to applied research and operational frameworks in risk-based cybersecurity and compliance for regulated financial institutions.",
-        },
-        {
-          name: "Strategic Corporate Diplomacy",
-          text: "Managed high-level stakeholder relations across regional economic, trade, and civic platforms, building alignment between financial institutions, commercial hubs, and public sector bodies.",
-        },
-      ],
-      qualifications: [
-        {
-          name: "Specialization",
-          text: "Advanced Banking & Finance, Enterprise Risk Governance, and Cyber Risk Management in Financial Systems.",
-        },
-        {
-          name: "Academic credentials",
-          text: "Postgraduate and advanced studies in Banking and Finance (Bayero University, Kano).",
-        },
-        { name: "Professional standing", text: "Senior Financial Executive and Strategic Corporate Advisor." },
-      ],
-      engagementAreas: [
-        "Corporate Capital Structuring",
-        "Non-Interest Debt Advisory",
-        "Enterprise Risk Audits",
-        "Public-Private Financing Frameworks",
-      ],
-    },
+      "As Chief Executive Officer and Strategic Partner, leads Silgo Meta's overall direction and its strategic partnerships across the firm's practice areas.",
+    focus: ["Executive leadership", "Strategic partnerships"],
   },
   {
     name: "Fadil Murtala Usman",
     initials: "FMU",
     title: "Chief Operating Officer (COO) & Strategic Advisory Lead",
     summary:
-      "Professional with decades of experience spanning legislative policy advisory, executive administration, information management, library and political science, and corporate strategic consulting.",
-    focus: ["Operations", "Strategic advisory", "Policy & governance"],
-    profile: {
-      overview: [
-        "Fadil Murtala Usman brings decades of experience spanning legislative policy advisory, executive administration, information management, library and political science, and corporate strategic consulting.",
-        "As Chief Operating Officer and Strategic Advisory Lead, he oversees the firm's operations and leads its strategic advisory work.",
-      ],
-    },
+      "As Chief Operating Officer and Strategic Advisory Lead, oversees the firm's operations and leads its strategic advisory work.",
+    focus: ["Operations", "Strategic advisory"],
   },
 ];
-
-/**
- * Board and senior advisers. Individual names are not published until
- * confirmed. Wording avoids implying regulatory authorization.
- */
-export const boardStatement =
-  "Silgo Meta's board directors and senior advisers include experienced industry leaders, capital market advisers, and policy experts who support the firm's governance, regulatory compliance, and fiduciary standards.";
-
-/** Official mission and vision (company profile, section 5). */
-export const missionVision = [
-  {
-    label: "Vision",
-    text: "To be Africa's most trusted strategic advisory firm, recognized globally for institutionalizing corporate growth, capital market access, and transformative technology solutions.",
-  },
-  {
-    label: "Mission",
-    text: "To deliver rigorous, insight-driven strategy, capital structuring, and digital transformation that creates lasting economic value for enterprise clients and public sector institutions.",
-  },
-] as const;
 
 /** The six-phase client engagement process (see src/content/corporate.ts). */
 export const engagementSteps = engagementProcess.phases.map((p) => ({ title: p.title, short: p.short, text: p.text }));

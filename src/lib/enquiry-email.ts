@@ -12,7 +12,7 @@ import type { EnquiryRoute } from "./contact-routing";
 
 export const COMPANY = {
   name: "SILGO META LIMITED",
-  rc: "RC No. 6879305",
+  rc: "RC No. 679305",
   phone: "+234-906-8888-488",
   website: "silgometa.com.ng",
   locations: "Abuja | Kano | Nigeria",

@@ -16,29 +16,29 @@ const programmes = [
   {
     icon: GraduationCap,
     title: "Graduate Analyst Programs",
-    text: "Nurturing high-performing graduates in finance, information management, and political economy.",
+    text: "For graduates beginning their careers in advisory, research and transaction support.",
   },
   {
     icon: Briefcase,
     title: "Experienced Advisory Associates",
-    text: "For seasoned professionals in debt capital markets, corporate law, real estate advisory, and full-stack software architecture.",
+    text: "For professionals with relevant experience who can contribute to client mandates from day one.",
   },
 ];
 
 const talentAreas = [
-  "Finance & debt capital markets",
+  "Finance",
   "Information management",
   "Political economy",
   "Corporate law",
   "Real estate advisory",
-  "Full-stack software architecture",
+  "Software architecture",
 ];
 
 const culture = [
   { title: "Performance-driven", text: "Clear expectations and ownership of results for clients." },
   { title: "Collaborative", text: "Work across practice areas, with colleagues and partners." },
-  { title: "Highly ethical", text: "Integrity and compliance at the centre of how we work." },
-  { title: "Dedicated to economic development", text: "Advisory work that contributes to lasting economic value." },
+  { title: "Ethical", text: "Integrity and compliance at the centre of how we work." },
+  { title: "Development-focused", text: "Learning and growth built into every role." },
 ];
 
 const careersEmail = contact.careersEmail;
@@ -50,7 +50,7 @@ export default function CareersPage() {
       <PageHero
         eyebrow="Careers"
         title="Build your career in strategic advisory"
-        intro="At Silgo Meta, we foster an environment of intellectual excellence, strategic rigour, and impactful advisory work, at the intersection of finance, strategy, technology and governance."
+        intro="Silgo Meta is interested in talented people who want to work at the intersection of finance, strategy, technology and governance."
         breadcrumbs={[{ href: "/careers", label: "Careers" }]}
       />
 
