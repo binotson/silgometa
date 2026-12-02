@@ -5,26 +5,14 @@ import { ButtonLink, Container, Section, SectionHeading, TextLink } from "@/comp
 import { pageMetadata } from "@/lib/metadata";
 import { brandIdentity } from "@/content/corporate";
 import { corePillars } from "@/content/services";
-import { company, mapSearchUrl, offices } from "@/content/site";
+import { company, mapSearchUrl, missionVision, offices } from "@/content/site";
 
 export const metadata = pageMetadata({
   title: "About Us",
   description:
-    "The brand identity of SILGO META LIMITED (RC No. 679305): Sil-Go (silver and gold, enduring value and real capital) and Meta (technology and the digital frontier). Offices in Abuja and Kano.",
+    "The brand identity of SILGO META LIMITED (RC No. 6879305): Sil-Go (silver and gold, enduring value and real capital) and Meta (technology and the digital frontier). Offices in Abuja and Kano.",
   path: "/about",
 });
-
-/* Mission and vision wording is drafted from the company profile's positioning and values — client to confirm. */
-const missionVision = [
-  {
-    label: "Mission",
-    text: "To connect viable businesses with appropriate sources of capital, and to strengthen their readiness, financial propositions and institutional foundations for sustainable growth.",
-  },
-  {
-    label: "Vision",
-    text: "To be a trusted strategic partner for enterprises, institutions and investors, recognized for integrity, institutional clarity and lasting results.",
-  },
-];
 
 export default function AboutPage() {
   return (
@@ -114,6 +102,24 @@ export default function AboutPage() {
                   <dt className="text-sm text-muted">Registration number</dt>
                   <dd className="mt-1 font-serif text-xl font-semibold text-navy-900">{company.rcLabel}</dd>
                 </div>
+                <div>
+                  <dt className="text-sm text-muted">Date of incorporation</dt>
+                  <dd className="mt-1 text-base text-slate">
+                    <time dateTime={company.incorporatedOn}>{company.incorporatedLabel}</time>
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-sm text-muted">Tax Identification Number (TIN)</dt>
+                  <dd className="mt-1 text-base text-slate">{company.taxId}</dd>
+                </div>
+                <div>
+                  <dt className="text-sm text-muted">Company type</dt>
+                  <dd className="mt-1 text-base text-slate">{company.companyType}</dd>
+                </div>
+                <div>
+                  <dt className="text-sm text-muted">Governing law</dt>
+                  <dd className="mt-1 text-base text-slate">Companies and Allied Matters Act (CAMA) 2020</dd>
+                </div>
                 <div className="sm:col-span-2">
                   <dt className="text-sm text-muted">Registry</dt>
                   <dd className="mt-1 text-base text-slate">Corporate Affairs Commission (CAC), Nigeria</dd>
@@ -165,6 +171,11 @@ export default function AboutPage() {
               </div>
             ))}
           </div>
+          <p className="mt-8 max-w-3xl text-base leading-relaxed text-slate">
+            <span className="font-semibold text-navy-900">Digital ecosystem &amp; technical alliances:</span> our
+            multi-channel digital presence is supported by infrastructure partnerships with{" "}
+            {company.technicalAlliances.join(" and ")}.
+          </p>
         </Container>
       </Section>
 

@@ -61,6 +61,7 @@ export const services: Service[] = [
       { name: "Commercial Paper and corporate bond market access preparation" },
       { name: "Project finance and infrastructure funding linkages" },
       { name: "Debt restructuring and refinancing facilitation" },
+      { name: "Receivables financing facilitation" },
       { name: "Private placement and strategic investment introductions" },
       { name: "Joint venture and financial partnership facilitation" },
     ],
@@ -163,6 +164,10 @@ export const services: Service[] = [
       { name: "Business process automation" },
       { name: "Technology investment feasibility assessment" },
       { name: "Digital infrastructure project development support" },
+      { name: "Enterprise software architecture and cloud infrastructure integration advisory" },
+      { name: "Fintech software solutions and digital currency framework advisory" },
+      { name: "ICT infrastructure, data centre systems, and network integration (LAN/WAN/VSAT) advisory" },
+      { name: "Digital media, mobility solutions, and transport fleet conversion technology advisory" },
     ],
     clients: [
       "Financial institutions and fintechs",
@@ -197,6 +202,9 @@ export const services: Service[] = [
       { name: "Commercial partnership development" },
       { name: "Financial documentation improvement" },
       { name: "Executive advisory support" },
+      { name: "Institutional restructuring, executive capacity building, and HR optimization" },
+      { name: "Feasibility studies, socio-economic research, and market validation reports" },
+      { name: "Regulatory compliance reviews" },
     ],
     clients: [
       "Family-owned and growing businesses",

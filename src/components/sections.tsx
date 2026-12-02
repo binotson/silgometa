@@ -311,7 +311,27 @@ export function DataTable<K extends string>({
   );
 }
 
-export function LeaderCard({ leader }: { leader: Leader }) {
+function ProfileList({ title, items }: { title: string; items: { name: string; text: string }[] }) {
+  return (
+    <div className="mt-8">
+      <h4 className="text-sm font-semibold tracking-[0.14em] text-gold-700 uppercase">{title}</h4>
+      <ul className="mt-4 space-y-4">
+        {items.map((item) => (
+          <li key={item.name} className="border-l-2 border-gold-500/60 pl-4 text-base leading-relaxed text-slate">
+            <span className="font-semibold text-navy-900">{item.name}:</span> {item.text}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/**
+ * Leader card. `detailed` shows the full biography (Leadership page);
+ * otherwise only the short summary is shown (home page).
+ */
+export function LeaderCard({ leader, detailed = false }: { leader: Leader; detailed?: boolean }) {
+  const profile = detailed ? leader.profile : undefined;
   return (
     <article className="reveal flex flex-col gap-6 border-t border-navy-900/15 pt-8 sm:flex-row">
       <div
@@ -320,10 +340,21 @@ export function LeaderCard({ leader }: { leader: Leader }) {
       >
         {leader.initials}
       </div>
-      <div>
+      <div className="min-w-0 flex-1">
         <h3 className="font-serif text-2xl font-semibold text-navy-900">{leader.name}</h3>
         <p className="mt-1 text-base font-medium text-gold-700">{leader.title}</p>
-        <p className="mt-4 text-base leading-relaxed text-slate">{leader.summary}</p>
+        {profile?.role && <p className="mt-1 text-sm text-muted">{profile.role}</p>}
+        {profile ? (
+          <div className="mt-4 space-y-4">
+            {profile.overview.map((p) => (
+              <p key={p} className="text-base leading-relaxed text-slate">
+                {p}
+              </p>
+            ))}
+          </div>
+        ) : (
+          <p className="mt-4 text-base leading-relaxed text-slate">{leader.summary}</p>
+        )}
         <ul className="mt-4 flex flex-wrap gap-2" aria-label="Areas of responsibility">
           {leader.focus.map((f) => (
             <li key={f} className="rounded-full bg-mist px-3 py-1 text-sm text-navy-800">
@@ -331,6 +362,18 @@ export function LeaderCard({ leader }: { leader: Leader }) {
             </li>
           ))}
         </ul>
+        {profile?.practiceAreas && <ProfileList title="Core advisory practice areas" items={profile.practiceAreas} />}
+        {profile?.achievements && (
+          <ProfileList title="Key professional achievements" items={profile.achievements} />
+        )}
+        {profile?.qualifications && (
+          <ProfileList title="Qualifications & academic background" items={profile.qualifications} />
+        )}
+        {profile?.engagementAreas && (
+          <p className="mt-8 rounded-sm bg-mist px-5 py-4 text-base text-navy-900">
+            <span className="font-semibold">Areas for engagement:</span> {profile.engagementAreas.join(" · ")}
+          </p>
+        )}
       </div>
     </article>
   );

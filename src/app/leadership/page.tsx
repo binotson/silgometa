@@ -2,7 +2,7 @@ import Link from "next/link";
 import { CtaBand, LeaderCard, PageHero } from "@/components/sections";
 import { Container, Section, SectionHeading } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
-import { leaders, values } from "@/content/site";
+import { boardStatement, leaders, values } from "@/content/site";
 
 export const metadata = pageMetadata({
   title: "Leadership & Governance",
@@ -30,7 +30,7 @@ export default function LeadershipPage() {
           </div>
           <div className="space-y-12 lg:col-span-8">
             {leaders.map((l) => (
-              <LeaderCard key={l.name} leader={l} />
+              <LeaderCard key={l.name} leader={l} detailed />
             ))}
           </div>
         </Container>
@@ -59,8 +59,9 @@ export default function LeadershipPage() {
               </Link>{" "}
               page.
             </p>
+            <p>{boardStatement}</p>
             <p className="text-base text-muted">
-              Details of the board and senior advisers will be published here once confirmed.
+              Individual details of the board and senior advisers will be published here once confirmed.
             </p>
           </div>
         </Container>

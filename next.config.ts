@@ -26,6 +26,13 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // www.silgometa.com.ng forwards to the canonical bare domain, keeping the path.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.silgometa.com.ng" }],
+        destination: "https://silgometa.com.ng/:path*",
+        permanent: true,
+      },
       {
         source: "/projects/asteks-commercial-paper",
         destination: "/projects/commercial-paper-readiness",

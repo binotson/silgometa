@@ -8,7 +8,7 @@ import { company } from "@/content/site";
 export const metadata = pageMetadata({
   title: "Governance & Compliance",
   description:
-    "Engagement governance, professional standards and regulatory positioning of SILGO META LIMITED (RC No. 679305), an independent corporate advisory and strategic financial facilitation company.",
+    "Engagement governance, professional standards and regulatory positioning of SILGO META LIMITED (RC No. 6879305), an independent corporate advisory and strategic financial facilitation company.",
   path: "/governance",
 });
 
