@@ -1,7 +1,7 @@
 "use strict";
 
 /**
- * minimatch 3.x API on top of the patched minimatch 11.0.4.
+ * minimatch 3.x API on top of the patched minimatch 11.0.10.
  *
  * Why: ESLint, @eslint/eslintrc, eslint-plugin-import, eslint-plugin-react and
  * eslint-plugin-jsx-a11y still depend on minimatch ^3, and every minimatch
@@ -10,7 +10,7 @@
  * shape these packages rely on: `require("minimatch")` returning a callable
  * function that also carries `.Minimatch`, `.filter`, `.makeRe`, etc.
  *
- * This module restores that shape and delegates all matching to 11.0.4.
+ * This module restores that shape and delegates all matching to 11.0.10.
  * It is wired in through `overrides` in the root package.json for
  * `minimatch@^3` only, and is used by development tooling (ESLint) only.
  *
@@ -21,7 +21,7 @@
  * minimatch >= 11.0.1.
  */
 
-// The patched minimatch 11.0.4, installed at the project root under the alias
+// The patched minimatch 11.0.10, installed at the project root under the alias
 // "minimatch-11" (see devDependencies). The shim has no dependencies of its
 // own, so npm 12 (allow-remote=none) can install it with `npm ci`.
 const mm = require("minimatch-11");

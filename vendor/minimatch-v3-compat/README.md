@@ -9,8 +9,8 @@ below 11.0.1 is covered by
 
 minimatch 11 dropped the 3.x CommonJS shape (a callable module), so it cannot be
 substituted directly. This shim exposes the 3.x API and delegates all matching to
-the patched **minimatch 11.0.4**, which is installed at the project root
-under the alias `minimatch-11` (`"minimatch-11": "npm:minimatch@11.0.4"` in
+the patched **minimatch 11.0.10**, which is installed at the project root
+under the alias `minimatch-11` (`"minimatch-11": "npm:minimatch@11.0.10"` in
 `devDependencies`). The shim itself has no dependencies.
 
 - Wired in by `overrides` → `"minimatch@^3"` in the root `package.json`.

@@ -27,7 +27,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "minimatch": "file:./vendor/minimatch-v3-compat",
-    "minimatch-11": "npm:minimatch@11.0.4",
+    "minimatch-11": "npm:minimatch@11.0.10",
     "tailwindcss": "^4",
     "typescript": "^5",
     "vitest": "^5.0.5"
@@ -38,7 +38,7 @@
   "overrides": {
     "minimatch@^3": "$minimatch",
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.4"
+      "minimatch": "^11.0.10"
     }
   }
 }
